@@ -1,0 +1,15 @@
+Copyright (c) 2026 Paul Oberosler
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Provenance
+----------
+All assembly in this directory is independently written. No source code from
+the Linux kernel, U-Boot, or any other project was copied.
+
+Hardware register addresses, bit layouts, and offsets are facts about the
+Qualcomm QRB2210 SoC. They were determined from publicly available register
+documentation and the board's own shipped device tree, cross-checked against
+open-source drivers used purely as reference documentation, and verified by
+measurement on the hardware. References to driver names in comments identify
+where a register fact was documented, not a source of copied code.

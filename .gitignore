@@ -1,0 +1,18 @@
+# Build artifacts
+build/
+*.o
+b.efi
+
+# macOS
+.DS_Store
+
+# Local development backup of the pre-cleanup sources
+.comment-backup/
+
+# Generated flash image, and _flash/ which holds Qualcomm's proprietary signed
+# Firehose programmer. Never redistribute.
+board/_flash/
+board/myesp.img
+
+# Local machine paths for the flash scripts
+board/config.sh

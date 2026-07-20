@@ -1,0 +1,14 @@
+# Copy this file to config.sh and fill in the paths for your machine.
+# config.sh is git-ignored. See ../docs/board-flashing.md for where to get
+# these files. Any value can also be overridden from the environment.
+
+# qdl: the EDL flashing tool (build from github.com/linux-msm/qdl).
+QDL="${QDL:-$HOME/qdl/qdl}"
+
+# prog_firehose_ddr.elf: Qualcomm's signed Firehose programmer, shipped in the
+# Arduino UNO Q Debian image under flash/. Proprietary; do not redistribute.
+FIREHOSE="${FIREHOSE:-$HOME/uno-q-image/flash/prog_firehose_ddr.elf}"
+
+# disk-sdcard.img.esp: the stock Debian ESP, from the same image. Only needed
+# by restore-esp.sh to roll the board back to factory boot.
+DEBIAN_ESP="${DEBIAN_ESP:-$HOME/uno-q-image/disk-sdcard.img.esp}"
